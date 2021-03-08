@@ -1,11 +1,10 @@
+# Getting Started
 Lets learn how to configure Crynn for use.
 
 Crynn is a **static library.** To use it, you must statically link it to your project in Visual Studio.
 
 As of now, Crynn only supports building to Visual Studio. VS2019 is recommended. Previous versions of Visual Studio have not been tested.
 
-# Getting Started
-# Getting Started:
 ## Downloading Crynn:
 To get started, you will need a copy of the Crynn source. If you have Git installed, you can download Crynn by running this command in the console:
 `git clone https://github.com/wmcnamara/crynn.git`
