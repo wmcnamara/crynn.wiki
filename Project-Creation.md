@@ -11,4 +11,10 @@ If you are new to Crynn, it is highly recommended that while learning you test s
 
 ***
 
-If everything compiles, and you can run the new project, you should be good to go. If you are receiving an error or have trouble creating a project, open a Github Issue [here.](https://github.com/wmcnamara/crynn/issues)
+If everything compiles, and you can run the new project, you should be good to go. 
+
+If you are receiving an error or have trouble creating a project, open a Github Issue [here.](https://github.com/wmcnamara/crynn/issues)
+
+***
+
+In the next tutorial, basic programming in Crynn will be discussed.
