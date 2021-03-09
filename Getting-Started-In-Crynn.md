@@ -1,1 +1,0 @@
-Introduction to the Crynn Game Engine. Covers project creation and basic scripting.
