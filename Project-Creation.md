@@ -18,8 +18,6 @@ If you've tested a bit with the Example.cpp in the previous step and think you'r
 
 ![reference example image](https://i.imgur.com/sjT8vjJ.png)
 
-***
-
 If everything compiles, and you can run the new project, you should be good to go. 
 
 If you are receiving an error or have trouble creating a project, open a Github Issue [here.](https://github.com/wmcnamara/crynn/issues)
