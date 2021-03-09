@@ -27,3 +27,6 @@ If you are receiving an error or have trouble creating a project, open a Github 
 ***
 
 In the next tutorial, basic programming in Crynn will be discussed.
+
+### Next Tutorial
+https://github.com/wmcnamara/crynn/wiki/Intro-to-Programming-in-Crynn
