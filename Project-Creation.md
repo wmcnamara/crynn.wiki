@@ -2,6 +2,9 @@
 If you are new to Crynn, it is highly recommended that while learning you test stuff out in the `Example.cpp` file included with Crynn, and add project files to Crynn as needed. This allows you to easily extend the engine, and makes iterating quicker because you do not need to configure a project.
 
 # Creating a new project
+
+If you're ready to start a new project, and you've tested a bit with the Example.cpp, its time to create a new project.
+
 1. Follow the steps in the previous chapter to generate a solution with Crynn.
 2. Create a new project. To do this, go `File -> New -> Project`, or simply CTRL + SHIFT + N.
 3. Build Crynn to generate a .lib file. To do this, right click the project files for Crynn in the solution explorer, and select "build".
