@@ -1,4 +1,3 @@
-# Uniform Variables
 Creating shaders is inevitable part of the game development process. Something that can be very annoying about shaders is making sure uniform variables are set properly. To solve this, many built in Crynn components will automatically set uniforms for the shaders. The reference sheet below shows all the built in uniforms you can access. If you meet the dependency, the uniform will automatically be set, and can be used without worry.
 
 ## Built In Uniform Variables
