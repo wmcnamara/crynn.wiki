@@ -10,7 +10,9 @@ Remember that these names are *case sensitive* inside the shader. They follow pa
 |A float variable with the time since the program <br> started in seconds. |`uniform float time`|An instance of the Engine class.|
 
 ## Setting your own Uniform Variables
-To Set your own uniforms, override the `BeforeUpdate` function. You have to set these using a shader, but you can also use Shader::SetCurrent functions if you wish to not store a reference to it. You can get access to it by inheriting the `CrynnObject` class. Simple Example:
+To Set your own uniforms, override the `BeforeUpdate` function. You have to set these using a shader, but you can also use Shader::SetCurrent functions if you wish to not store a reference to it. You can get access to it by inheriting the `CrynnObject` class. 
+
+Simple Example:
 ```cpp
 class SetsUniforms : CrynnObject //BeforeUpdate
 {
