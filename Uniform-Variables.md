@@ -14,7 +14,7 @@ To Set your own uniforms, override the `BeforeUpdate` function. You have to set 
 
 Simple Example:
 ```cpp
-class SetsUniforms : CrynnObject //BeforeUpdate
+class SetUniform : CrynnObject //BeforeUpdate
 {
 public:
     //the frame deltaTime will be passed to this function
