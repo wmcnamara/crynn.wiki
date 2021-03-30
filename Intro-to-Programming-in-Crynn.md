@@ -17,4 +17,3 @@ From the comments on the two lines, its fairly easy to understand what this code
 
 - Crynn does not use an entity component system. It is inheritance based. This is likely to change sometime in the future, but for now it is completely inheritance based.
 - All entities inherit from the `CrynnObject` class.
-- Shading is fairly cumbersome, but doable.
