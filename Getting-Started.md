@@ -6,8 +6,9 @@ As of now, Crynn only supports building to Visual Studio. VS2019 is recommended.
 
 ## Downloading Crynn:
 To get started, you will need a copy of the Crynn source. If you have Git installed, you can download Crynn by running this command in the console:
-`git clone https://github.com/wmcnamara/crynn.git`
-The dependencies for Crynn are in the lib folder, and do not use submodules.
+`git clone https://github.com/wmcnamara/crynn.git --recursive`
+
+Make sure you recursively clone the repository. The dependencies for Crynn are in the lib folder.
 
 ## Building Crynn:
 Crynn previously supported Premake for building the engine, but now only supports building for Visual Studio.
