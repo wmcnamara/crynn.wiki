@@ -10,27 +10,20 @@ Current physics limitations in Crynn:
  - You cannot get accurate rotation state information from an object simulated by a rigidbody. What does this mean? If an object is simulated with a rigidbody, the euler XYZ angles stored in the objects transform will not update based on rotation simulated by the rigidbody.
 
 ## Using Rigidbodies
-To create a rigidbody, simply inherit from the `Rigidbody` class on the object you're trying to simulate, and pass a `RigidbodyDef` object to it in the constructor. 
-
-`RigidbodyDef` objects are a system from qu3e, and allow you to specify stuff like position, body type (dynamic, static, etc) and other things. You need to pass one to create a rigidbody. 
+To create a rigidbody, you'll need to use the `Rigidbody` class.
  
 Example:
 ```c++
-//this class will be simulated with rigidbody physics
-class PhysicsObject : CrynnObject, Rigidbody
-{	
-public:
-	PhysicsObject(RigidbodyDef def) : Rigidbody(def) {} //initialise the rigidbody
-};
+Transform tr; //Stores position, rotation and scale data about an object. We will simulate this with Rigidbody physics.
 
-/////////////Using that class/////////////////
+//First parameter: body type. eDynamic is full rigidbody simulation. You can also use eKinematicBody and eStaticBody.
+//Second parameter: a reference to the transform you want simulated.
+//Third parameter: the bounding box to use as collision. Check Rigidbody.h for more info on this.
+Rigidbody rb(eDynamicBody, tr, Box(Vec3(0, 0, 0), Vec3(1, 1, 1)));
 
-RigidbodyDef def;
-def.bodyType = eDynamicBody; //Full simulation. Gravity, collision etc. You can also use static and kinematic.
-def.position = Vec3(0, 0, 0);
-
-PhysicsObject physObj(def); //physObj position and rotation will now be fully simulated with rigidbody physics.
+//You can add more boxes with rb.AddBox()
 ```
+Its that easy!
 
 # Important Advice
 Because of the limitations in Crynn's rigidbody system, it is **highly recommended** that you only use the rigidbody dynamics system for simulating objects that do not need to be constantly kept track of, and of which the state you don't need to care about. What does this mean? Here are some examples.
