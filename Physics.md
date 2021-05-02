@@ -1,4 +1,4 @@
-Crynn has implemented rigidbody dynamics into the engine with the help of [qu3e](https://github.com/RandyGaul/qu3e), a lightweight physics engine. 
+Crynn has implemented rigidbody dynamics into the engine with the help of [qu3e](https://github.com/RandyGaul/qu3e), a lightweight 3D physics engine. 
 
 Qu3e is very simple to use and easy to integrate so it made sense for this project. Because Crynn relies strictly on qu3e for physics, it inherits any limitations from that project. To know more about qu3e and its limitations, I recommend you take a look at their [github repository](https://github.com/RandyGaul/qu3e).
 
