@@ -17,14 +17,9 @@ If you've tested a bit with the Example.cpp in the previous step and think you'r
 3. Because Crynn is a static library, to use it in an existing project you simply add the `crynn/src` directory to your include. To link it, navigate to the "References" option in your new project, pictured below. Right click, and select New Reference -> Check "Crynn", and hit ok.
 
 ![reference example image](https://i.imgur.com/sjT8vjJ.png)
-
-If everything compiles, and you can run the new project, you should be good to go. 
-
-If you are receiving an error or have trouble creating a project, open a Github Issue [here.](https://github.com/wmcnamara/crynn/issues)
-
 ***
 
-In the next tutorial, basic programming in Crynn will be discussed.
+Next, building the engine will be discussed.
 
-### Next Tutorial
-https://github.com/wmcnamara/crynn/wiki/Intro-to-Programming-in-Crynn
+### Read Next
+https://github.com/wmcnamara/crynn/wiki/Building-In-Crynn
