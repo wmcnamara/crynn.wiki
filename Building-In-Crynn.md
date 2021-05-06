@@ -1,5 +1,7 @@
 Setting up building in Crynn can be a bit confusing, so this article should help.
 
+## WARNING: Currently there is a build issue forcing Crynn users to manually build ASSIMP when downloading the library. Because this is cumbersome, it is recommended you try out Crynn at a later date while this gets patched.
+
 ## What you should know:
  - Considering Crynn is *not* intended for beginners, you should already be fairly experienced with Visual Studio and building and linking C++ projects. 
  - Crynn is a static library.
