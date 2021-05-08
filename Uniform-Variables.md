@@ -7,7 +7,7 @@ Remember that these names are *case sensitive* inside the shader. They follow pa
 | :----------- | :----------------------: | :-----------:|
 |A 3D vector with the world space camera position. | `uniform vec3 cameraPos` |An instance of the Camera class.|
 |A 4x4 matrix containing the model matrix of <br> the object being rendered.|`uniform mat4 model`|An instance of the MeshRenderer class.|
-|A float variable with the time since the program <br> started in seconds. |`uniform float time`|An instance of the Engine class.|
+|A float variable with the time since the program <br> started in seconds. |`uniform float time`|Set automatically.|
 |A 3x3 matrix containing the normal<br> matrix  of the mesh you are rendering.| `uniform mat4 normalMatrix` |An instance of the MeshRenderer class.|
 
 ## Setting your own Uniform Variables
