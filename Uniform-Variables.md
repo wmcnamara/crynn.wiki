@@ -8,7 +8,7 @@ Remember that these names are *case sensitive* inside the shader. They follow pa
 |A 3D vector with the world space camera position. | `uniform vec3 cameraPos` |An instance of the Camera class.|
 |A 4x4 matrix containing the model matrix of <br> the object being rendered.|`uniform mat4 model`|An instance of the MeshRenderer class.|
 |A float variable with the time since the program <br> started in seconds. |`uniform float time`|An instance of the Engine class.|
-|A 3x3 matrix containing the normal matrix of the mesh you are rendering.|`uniform mat4 normalMatrix`|An instance of MeshRenderer.|
+|A 3x3 matrix containing the normal matrix of the mesh <br> you are rendering.|`uniform mat4 normalMatrix`|An instance of MeshRenderer.|
 
 ## Setting your own Uniform Variables
 To Set your own uniforms, override the `BeforeUpdate` function. You have to set these using a shader, but you can also use Shader::SetCurrent functions if you wish to not store a reference to it. You can get access to it by inheriting the `CrynnObject` class. 
