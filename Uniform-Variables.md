@@ -4,7 +4,7 @@ Creating shaders is inevitable part of the game development process. Something t
 Remember that these names are *case sensitive* inside the shader. They follow pascalCase.
 
 | Variable Description       | GLSL Uniform Name | Dependency |
-| :----------- | :-----: | :----------- |
+| :----------- | :---------: | :----------- |
 |A 3D vector with the world space camera position. | `uniform vec3 cameraPos` |An instance of the Camera class.|
 |A 4x4 matrix containing the model matrix of <br> the object being rendered.|`uniform mat4 model`|An instance of the MeshRenderer class.|
 |A float variable with the time since the program <br> started in seconds. |`uniform float time`|An instance of the Engine class.|
