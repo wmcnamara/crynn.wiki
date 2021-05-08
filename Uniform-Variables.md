@@ -15,13 +15,12 @@ To Set your own uniforms, override the `BeforeUpdate` function. You have to set 
 
 Simple Example:
 ```cpp
-class SetUniform : CrynnObject //BeforeUpdate
+class SetUniform : CrynnObject //Inherit from to access Update
 {
 public:
     //the frame deltaTime will be passed to this function
-    void BeforeUpdate(double deltaTime) override 
+    void Update(float deltaTime) override 
     {
-        //in a cpp file.
         //Check shader docs for more info
         //set a uniform variable called "deltaTimeUnfiform" in the currently bound shader.
         Shader::SetFloatCurrent("deltaTimeUniform", deltaTime); 
