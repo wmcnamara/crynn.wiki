@@ -5,6 +5,11 @@ Setting up building in Crynn can be a bit confusing, so this article should help
 
  - Crynn is configured as an exe when you download it for easy testing, but its intended to be statically linked to your other projects.
 
+## New to Crynn?
+If you've downloaded Crynn, and are ready to begin testing, simply open the Crynn.sln file and run the debugger. Generally this is the green button at the top, but you can usually also press F5.
+
+This should run Crynn automatically, and you should see a black window open with no errors. If you see an error, repeat the steps or open an issue.
+
 ## Build Info:
  - Check the "Project Creation" article in the Crynn wiki first.
  - If you add a new C++ project and want to link it with Crynn, you will need to go into the Crynn project settings and copy these settings from Crynn to your project:
