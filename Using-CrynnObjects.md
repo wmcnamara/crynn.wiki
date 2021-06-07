@@ -23,7 +23,7 @@ int main()
 ```
 
 CrynnObject inherits from EventListener, which provides a set of virtual functions you can override to interact with the Crynn event system. These are as follows.
-| Function Signature       | Useage
+| Function Signature       | Usage
 | :------------- | :----------: 
 | void Update(float deltaTime)| Called every frame. `deltaTime` is the time in <br>seconds the previous frame took to render. |
 | void Start() | Called when the engine is initialized. Check the note for Unity users below for more information. |
