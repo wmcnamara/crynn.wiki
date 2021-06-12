@@ -19,7 +19,7 @@ This should run Crynn automatically, and you should see a black window open with
 
 ### Note
  - Ensure your project subsystem is set to build as a console app
- - Be sure that Crynn, assimp and Physics and any other default projects are added to the project references.
+ - Be sure that Crynn, and Physics and any other default projects are added to the project references.
 
 ![references example](https://i.imgur.com/RItdlmU.png)
 
