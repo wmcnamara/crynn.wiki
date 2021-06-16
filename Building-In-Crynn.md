@@ -1,7 +1,7 @@
 Setting up building in Crynn can be a bit confusing, so this article should help.
 
 ## What you should know:
- - Considering Crynn is *not* intended for beginners, you should already be fairly experienced with Visual Studio and building and linking C++ projects. 
+ - Considering Crynn is *not* intended for beginners, you should already be fairly experienced with C++, Visual Studio and building and linking C++ projects. 
 
  - Crynn is configured as an exe when you download it for easy testing, but its intended to be statically linked to your other projects.
 
